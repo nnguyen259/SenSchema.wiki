@@ -1,5 +1,8 @@
 # Quick reference
 
+Most tables can be found in the `data/text` subfolder relative to the installation path.
+The `dat` subfolder contains tables for the japanese version, `dat_en` for english, and `dat_fr` for french.
+
 | file name    | header name | contents |
 |--------------|-------------|----------|
 | t_active.tbl | ActiveVoiceTableData |  |
