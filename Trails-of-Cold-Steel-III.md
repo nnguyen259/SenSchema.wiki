@@ -2,6 +2,7 @@
 
 Most tables can be found in the `data/text` subfolder relative to the installation path.
 The `dat` subfolder contains tables for the japanese version, `dat_en` for english, and `dat_fr` for french.
+The file names may not be completely identical between languages (e.g. `item_en` instead of `item`).
 
 | file name    | header name | contents |
 |--------------|-------------|----------|
@@ -148,23 +149,23 @@ Order doesn't seem to matter, but they are normally sorted.
 | D | Do not move, i.e. only allow targets that are in range. |
 | E | Can target enemies. |
 | F | (not used) |
-| G | (only bosses) ? |
+| G | Monsters: Ailments and debuffs last at most one turn. |
 | H | ? |
 | I | Guarantee hit, ignoring AGL/evasion (but not shields or magic evasion). |
 | J | ? |
-| K | (only non-human bosses) ? |
+| K | ? (only non-human bosses) |
 | L | ? |
 | M | ? |
-| N | (normal attack only) ? |
-| O | (Shadow Stitch only) ? |
+| N | ? (normal attack only) |
+| O | ? (Shadow Stitch only) |
 | P | Can target party members. |
 | Q | ? |
 | R | Can target KO targets. |
-| S | ? |
+| S | Monsters: Show higher element efficacy (notebook and combat stats). |
 | T | ? |
 | U | ? |
 | V | ? |
 | W | ? |
 | X | ? |
 | Y | ? |
-| Z | Effect descriptions (first line of craft/item/etc description) is only auto-generated when this flag is _not_ present. |
+| Z | Effect description (first line of craft/item/etc description) is only auto-generated when this flag is _not_ present. |
