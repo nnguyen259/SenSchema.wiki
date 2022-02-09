@@ -6,12 +6,12 @@ The file names may not be completely identical between languages (e.g. `item_en`
 
 | file name    | header name | contents |
 |--------------|-------------|----------|
-| t_active.tbl | ActiveVoiceTableData |  |
+| t_active.tbl | ActiveVoiceTableData | Parameters for active voices that pop up during exploration (chest messages, big monster, etc...) |
 | t_assetcache.tbl | AssetCache |  |
 | t_attach.tbl | AttachTableData |  |
 | t_battle.tbl | BattleUIData |  |
 | t_bgm.tbl | bgm |  |
-| t_btlsys.tbl | AtBonus |  |
+| t_btlsys.tbl | AtBonus | AT Bonus pattern and likelihood |
 | t_btlsys.tbl | BattleVoiceData_A |  |
 | t_btlsys.tbl | BattleVoiceData_B |  |
 | t_btlsys.tbl | BattleVoiceData_C |  |
@@ -24,7 +24,7 @@ The file names may not be completely identical between languages (e.g. `item_en`
 | t_btlsys.tbl | MissionData |  |
 | t_btlsys.tbl | MissionText |  |
 | t_btlsys.tbl | #struct OverRisePoint |  |
-| t_btlsys.tbl | TacticalBonus |  |
+| t_btlsys.tbl | TacticalBonus | Victory Bonuses (First Strike, Scouter, etc...) |
 | t_chrdata.tbl | CharData |  |
 | t_chrdata.tbl | CharVoiceData |  |
 | t_chrdata.tbl | CheckEquipFlag |  |
@@ -42,7 +42,7 @@ The file names may not be completely identical between languages (e.g. `item_en`
 | t_fish.tbl | rod_parts |  |
 | t_fish.tbl | text_lst |  |
 | t_footstep.tbl | FootStepData |  |
-| t_hikitugi.tbl | hkitugi_lst |  |
+| t_hikitugi.tbl | hkitugi_lst | New Game+ Parameters |
 | t_horse.tbl | HorseData |  |
 | t_itemhelp.tbl | CompHelpData | Various descriptions for auto-generated descriptions (power rating, AoE size, …) |
 | t_itemhelp.tbl | ItemHelpData | Effect descriptions for auto-generated descriptions |
