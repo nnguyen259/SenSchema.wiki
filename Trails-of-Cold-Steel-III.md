@@ -169,3 +169,28 @@ Order doesn't seem to matter, but they are normally sorted.
 | X | ? |
 | Y | ? |
 | Z | Effect description (first line of craft/item/etc description) is only auto-generated when this flag is _not_ present. |
+
+
+# Color codes
+
+Some strings (e.g. item descriptions, carry over menu text, perhaps even all strings) allow changing the color using one of the following codes.
+The table is not necessarily exhaustive, other colors may be possible.
+
+| Code | Color | approximate HTML color code |
+|------|-------|-----------------------------|
+| `#0C` | white | `#ffffff` |
+| `#1C` | green | `#55ff8d` |
+| `#2C` | green | `#55ff8d` |
+| `#3C` | red | `#ff8d8d` |
+| `#4C` | red | `#ff8d8d` |
+| `#5C` | red | `#ff8d8d` |
+| `#6C` | blue | `#8dffff` |
+| `#7C` | blue | `#8dffff` |
+| `#8C` | very light blue | `#e2ffff` |
+| `#9C` | yellow | `#ffff71` |
+| `#10C` | white | `#ffffff` |
+| `#11C` | orange | `#ffe271` |
+| `#12C` | white | `#ffffff` |
+| `#13C` | white | `#ffffff` |
+| `#14C` | white | `#ffffff` |
+| `#15C` | white | `#ffffff` |
