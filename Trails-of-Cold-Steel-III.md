@@ -40,7 +40,7 @@ The file names may not be completely identical between languages (e.g. `item_en`
 | t_fish.tbl | rod_base |  |
 | t_fish.tbl | rod_lst |  |
 | t_fish.tbl | rod_parts |  |
-| t_fish.tbl | text_lst |  |
+| t_fish.tbl | text_lst | Fishing UI text |
 | t_footstep.tbl | FootStepData |  |
 | t_hikitugi.tbl | hkitugi_lst | New Game+ Parameters |
 | t_horse.tbl | HorseData |  |
@@ -48,13 +48,13 @@ The file names may not be completely identical between languages (e.g. `item_en`
 | t_itemhelp.tbl | ItemHelpData | Effect descriptions for auto-generated descriptions |
 | t_item.tbl | item_q | Quartzes |
 | t_item.tbl | item | Weapons, accessories, food, books, ... |
-| t_jump.tbl | MapJumpData |  |
+| t_jump.tbl | MapJumpData | Fast Travel menu data |
 | t_likelv.tbl | LikeChara |  |
 | t_likelv.tbl | LikeLevelExp |  |
 | t_linkab.tbl | LinkAbList |  |
 | t_linkab.tbl | LinkAbRateA |  |
 | t_linkab.tbl | LinkAbRateB |  |
-| t_linkab.tbl | LinkAbText |  |
+| t_linkab.tbl | LinkAbText | Link ability names and descriptions |
 | t_linkab.tbl | LinkLevelExp |  |
 | t_magic.tbl | btcalc |  |
 | t_magic.tbl | magic | Arts, crafts, brave orders |
@@ -63,13 +63,13 @@ The file names may not be completely identical between languages (e.g. `item_en`
 | t_marker.tbl | MarkerTableData |  |
 | t_mg07.tbl | MG07ChrData |  |
 | t_mg07.tbl | MG07PlayerList |  |
-| t_mg07.tbl | text_lst |  |
-| t_mg08.tbl | MG08Card |  |
-| t_mg08.tbl | MG08CharMsg |  |
-| t_mg08.tbl | MG08EnemyAi |  |
-| t_mg08.tbl | MG08PlyMsg |  |
-| t_mg08.tbl | MG08PresetDeck |  |
-| t_mg08.tbl | MG08Text |  |
+| t_mg07.tbl | text_lst | Pom! UI text (unused) |
+| t_mg08.tbl | MG08Card | Vantage Master card names, descriptions, attributes, and abilities |
+| t_mg08.tbl | MG08CharMsg | Vantage Master one-liners |
+| t_mg08.tbl | MG08EnemyAi | Enemy VM decks |
+| t_mg08.tbl | MG08PlyMsg | Vantage Master one-liners |
+| t_mg08.tbl | MG08PresetDeck | preset VM player decks |
+| t_mg08.tbl | MG08Text | Vantage Master UI text |
 | t_mg08.tbl | MG08Title |  |
 | t_mons.tbl | char_revise | (no rows) |
 | t_mons.tbl | status | Monster (enemy) stats |
@@ -82,16 +82,16 @@ The file names may not be completely identical between languages (e.g. `item_en`
 | t_name.tbl | NameTableData |  |
 | t_namevis.tbl | NameVis |  |
 | t_naviicon.tbl | NaviIconTableData |  |
-| t_navi.tbl | NaviTextData |  |
+| t_navi.tbl | NaviTextData | Quest hint overlay text |
 | t_navi.tbl | QSChapter |  |
-| t_notebook.tbl | QSBook |  |
-| t_notebook.tbl | QSChapter |  |
+| t_notebook.tbl | QSBook | Book titles |
+| t_notebook.tbl | QSChapter | Book titles |
 | t_notecard.tbl | QSCard |  |
-| t_notecard.tbl | QSChapter |  |
-| t_notechar.tbl | QSChapter |  |
-| t_notechar.tbl | QSChar |  |
+| t_notecard.tbl | QSChapter | Vantage Master card categories |
+| t_notechar.tbl | QSChapter | Character groups (class VIII, Allies, etc.) |
+| t_notechar.tbl | QSChar | Character notes |
 | t_notechar.tbl | TopPageData |  |
-| t_notecook.tbl | QSCook |  |
+| t_notecook.tbl | QSCook | Meal descriptions in cooking notebook |
 | t_notecook.tbl | QSCoolVoice |  |
 | t_notefish.tbl | QSFish |  |
 | t_notehelp.tbl | QSChapter |  |
@@ -104,15 +104,15 @@ The file names may not be completely identical between languages (e.g. `item_en`
 | t_orb.tbl | BaseList | Orbment line lengths and slot restrictions |
 | t_orb.tbl | OrbLineList | Position of each slot on the ARCUS |
 | t_partysele.tbl | PTBadTerm |  |
-| t_place.tbl | PlaceTableData |  |
+| t_place.tbl | PlaceTableData | Map names |
 | t_qu_cost.tbl | QuartzCost | Sepith cost for quartz synthesis |
-| t_quest.tbl | QSChapter |  |
+| t_quest.tbl | QSChapter | Chapters in some notebooks (mainly quest, vantage master) |
 | t_quest.tbl | QSPartResultAP |  |
 | t_quest.tbl | QSRank |  |
-| t_quest.tbl | QSText |  |
-| t_quest.tbl | QSTitle |  |
+| t_quest.tbl | QSText | Quest descriptions in the notebook |
+| t_quest.tbl | QSTitle | Quest titles (on the quest report / chapter result screen) |
 | t_quest.tbl | QSTrophyCheck |  |
-| t_quest.tbl | SchoolGrade |  |
+| t_quest.tbl | SchoolGrade | Academy Rank description text |
 | t_reverb.tbl | preset |  |
 | t_se.tbl | se |  |
 | t_shop.tbl | FPointItem |  |
@@ -127,7 +127,7 @@ The file names may not be completely identical between languages (e.g. `item_en`
 | t_status.tbl | game_difficulty | Base difficulty stat modifiers |
 | t_status.tbl | status_p | Player character stats |
 | t_status.tbl | status_revise | Per-stat modifier for harder difficulties |
-| t_text.tbl | TextTableData |  |
+| t_text.tbl | TextTableData | UI text |
 | t_title.tbl | TitleData |  |
 | t_trade.tbl | trade |  |
 | t_vctiming.tbl | VoiceTiming |  |
